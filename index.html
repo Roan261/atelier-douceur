@@ -130,6 +130,22 @@ a{color:#6B1425}a:hover{color:#2A1518}
     </div>
   </section>
 
+  <!-- ATELIER / LÉANE -->
+  <section id="atelier" class="pat-cils" style="background-color: #6B1425">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 24px">
+      <div style="flex: 1 1 340px; min-width: 0; min-height: 480px; border-radius: 28px; overflow: hidden; background: #F3DADD; position: relative">
+        <img src="assets/leane.jpg" alt="Portrait de Léane, fondatrice d’Atelier Douceur" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block">
+        <span style="position: absolute; left: 18px; bottom: 18px; padding: 8px 16px; border-radius: 999px; background: rgba(251,246,243,.94); font-family: 'Bodoni Moda', serif; font-style: italic; font-size: 17px; color: #6B1425">Léane</span>
+      </div>
+      <div style="flex: 1.5 1 460px; min-width: 0; background: #FBF6F3; box-sizing: border-box; padding: clamp(36px, 5vw, 64px); border-radius: 28px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 24px; text-align: left">
+        <h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(34px, 4vw, 50px); line-height: 1.08; letter-spacing: -0.015em">Bonjour, <span style="font-style: italic; color: #6B1425">moi c’est Léane.</span></h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.75; font-weight: 300; color: #2A1518">Atelier Douceur, c’est un lieu cocooning et minimaliste, aménagé chez moi pour que vous puissiez vraiment souffler. Diplômée d’un CAP esthétique, cosmétique et parfumerie, j’ai suivi plusieurs formations en beauté du regard et je pratique depuis 4 ans le cil à cil, le mixte, le YY et le volume russe.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.75; font-weight: 300; color: #2A1518">Et le suivi ne s’arrête pas à la fin du rendez-vous : une question après votre prestation, je reste disponible.</p>
+        <span style="font-family: 'Ms Madi', cursive; font-size: 46px; line-height: 1; color: #6B1425">à très vite</span>
+      </div>
+    </div>
+  </section>
+
   <!-- COMPARATEUR -->
   <section id="comparer" style="background: #F3DADD">
     <div style="max-width: 1200px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
@@ -137,6 +153,7 @@ a{color:#6B1425}a:hover{color:#2A1518}
         <h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(36px, 4.2vw, 54px); line-height: 1.04; letter-spacing: -0.015em">Faites glisser, <span style="font-style: italic; color: #6B1425">choisissez votre style</span></h2>
         <p style="margin: 0; max-width: 420px; font-size: 16px; line-height: 1.65; font-weight: 300; color: #4A3236">Naturel ou plus intense ? Comparez deux rendus réalisés à l’atelier en déplaçant le curseur.</p>
         <div id="pairTabs" role="tablist" aria-label="Choisir une comparaison" style="display: flex; gap: 10px; flex-wrap: wrap">
+          
         </div>
         <div style="display: flex; flex-direction: column; gap: 6px; padding-top: 20px; border-top: 1px solid #E2AEB6">
           <span style="font-family: 'Bodoni Moda', serif; font-size: 22px; color: #6B1425" id="pairTitle"></span>
@@ -158,8 +175,43 @@ a{color:#6B1425}a:hover{color:#2A1518}
     </div>
   </section>
 
+  <!-- GALERIE -->
+  <section aria-labelledby="galerie-titre" style="width: 100%; padding: 112px 0 0">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 48px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <h2 id="galerie-titre" style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.015em">Réalisé <span style="font-style: italic; color: #6B1425">à l’atelier</span></h2>
+        <p style="margin: 0; max-width: 420px; font-size: 16px; line-height: 1.65; font-weight: 300; color: #4A3236">Quelques poses récentes. Chaque résultat est pensé pour la cliente, jamais copié-collé.</p>
+      </div>
+      <a href="https://www.instagram.com/atelierddouceur/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; font-size: 14px; font-weight: 500; border-bottom: 1px solid #E2AEB6">Tout voir sur Instagram<svg width="22" height="10" viewBox="0 0 22 10" aria-hidden="true" fill="none" stroke="#6B1425" stroke-width="1.2" stroke-linecap="round"><path d="M1 5h19M16 1l4 4-4 4"/></svg></a>
+    </div>
+    <div class="bande" style="width: 100%; overflow: hidden">
+      <div class="track-g" id="galTrack">
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS -->
+  <section id="avis" style="max-width: 1200px; margin: 0 auto; padding: 112px 24px 48px; display: flex; flex-direction: column; gap: 48px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
+      <h2 style="margin: 0; max-width: 560px; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.015em">Elles en parlent <span style="font-style: italic; color: #6B1425">mieux que moi</span></h2>
+    </div>
+  </section>
+  <div style="width: 100%; display: flex; flex-direction: column; gap: 20px; padding-bottom: 112px">
+    <div class="bande" style="width: 100%; overflow: hidden">
+      <div class="track" id="avis1">
+        
+      </div>
+    </div>
+    <div class="bande" style="width: 100%; overflow: hidden">
+      <div class="track lent inverse" id="avis2">
+        
+      </div>
+    </div>
+  </div>
+
   <!-- TECHNIQUES ONGLES -->
-  <section style="max-width: 1200px; margin: 0 auto; padding: 112px 24px; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start">
+  <section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 112px; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start">
     <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
       <h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(34px, 4vw, 50px); line-height: 1.06; letter-spacing: -0.015em">Sans limage, <span style="font-style: italic; color: #6B1425">pour toujours plus de finesse</span></h2>
       <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
@@ -176,60 +228,13 @@ a{color:#6B1425}a:hover{color:#2A1518}
     </dl>
   </section>
 
-  <!-- GALERIE -->
-  <section aria-labelledby="galerie-titre" style="width: 100%; padding: 8px 0 112px">
-    <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 48px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px">
-      <div style="display: flex; flex-direction: column; gap: 14px">
-        <h2 id="galerie-titre" style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.015em">Réalisé <span style="font-style: italic; color: #6B1425">à l’atelier</span></h2>
-        <p style="margin: 0; max-width: 420px; font-size: 16px; line-height: 1.65; font-weight: 300; color: #4A3236">Quelques poses récentes. Chaque résultat est pensé pour la cliente, jamais copié-collé.</p>
-      </div>
-      <a href="https://www.instagram.com/atelierddouceur/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; font-size: 14px; font-weight: 500; border-bottom: 1px solid #E2AEB6">Tout voir sur Instagram<svg width="22" height="10" viewBox="0 0 22 10" aria-hidden="true" fill="none" stroke="#6B1425" stroke-width="1.2" stroke-linecap="round"><path d="M1 5h19M16 1l4 4-4 4"/></svg></a>
-    </div>
-    <div class="bande" style="width: 100%; overflow: hidden">
-      <div class="track-g" id="galTrack">
-      </div>
-    </div>
-  </section>
-
-  <!-- ATELIER / LÉANE -->
-  <section id="atelier" class="pat-cils" style="background-color: #6B1425">
-    <div style="max-width: 1200px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 24px">
-      <div style="flex: 1 1 340px; min-width: 0; min-height: 480px; border-radius: 28px; overflow: hidden; background: #F3DADD; position: relative">
-        <img src="assets/leane.jpg" alt="Portrait de Léane, fondatrice d’Atelier Douceur" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block">
-        <span style="position: absolute; left: 18px; bottom: 18px; padding: 8px 16px; border-radius: 999px; background: rgba(251,246,243,.94); font-family: 'Bodoni Moda', serif; font-style: italic; font-size: 17px; color: #6B1425">Léane</span>
-      </div>
-      <div style="flex: 1.5 1 460px; min-width: 0; background: #FBF6F3; box-sizing: border-box; padding: clamp(36px, 5vw, 64px); border-radius: 28px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 24px; text-align: left">
-        <h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(34px, 4vw, 50px); line-height: 1.08; letter-spacing: -0.015em">Bonjour, <span style="font-style: italic; color: #6B1425">moi c’est Léane.</span></h2>
-        <p style="margin: 0; font-size: 17px; line-height: 1.75; font-weight: 300; color: #2A1518">Atelier Douceur, c’est un lieu cocooning et minimaliste, aménagé chez moi pour que vous puissiez vraiment souffler. Diplômée d’un CAP esthétique, cosmétique et parfumerie, j’ai suivi plusieurs formations en beauté du regard et je pratique depuis 4 ans le cil à cil, le mixte, le YY et le volume russe.</p>
-        <p style="margin: 0; font-size: 17px; line-height: 1.75; font-weight: 300; color: #2A1518">Et le suivi ne s’arrête pas à la fin du rendez-vous : une question après votre prestation, je reste disponible.</p>
-        <span style="font-family: 'Ms Madi', cursive; font-size: 46px; line-height: 1; color: #6B1425">à très vite</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- AVIS -->
-  <section id="avis" style="max-width: 1200px; margin: 0 auto; padding: 112px 24px 48px; display: flex; flex-direction: column; gap: 48px">
-    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
-      <h2 style="margin: 0; max-width: 560px; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.015em">Elles en parlent <span style="font-style: italic; color: #6B1425">mieux que moi</span></h2>
-    </div>
-  </section>
-  <div style="width: 100%; display: flex; flex-direction: column; gap: 20px; padding-bottom: 112px">
-    <div class="bande" style="width: 100%; overflow: hidden">
-      <div class="track" id="avis1">
-      </div>
-    </div>
-    <div class="bande" style="width: 100%; overflow: hidden">
-      <div class="track lent inverse" id="avis2">
-      </div>
-    </div>
-  </div>
-
   <!-- TARIFS -->
   <section id="tarifs" style="background: #FFFFFF; border-top: 1px solid #F0E2E2">
     <div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px">
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
         <h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.015em">La carte <span style="font-style: italic; color: #6B1425">des soins</span></h2>
         <div id="tarifTabs" role="tablist" aria-label="Catégories de soins" style="display: flex; gap: 8px; flex-wrap: wrap">
+          
         </div>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
@@ -241,6 +246,7 @@ a{color:#6B1425}a:hover{color:#2A1518}
           <p style="margin: 0; font-size: 14px; line-height: 1.6; font-weight: 300; color: #4A3236" id="tarifIntro"></p>
         </div>
         <div id="tarifGroups" style="flex: 2 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 28px 36px; align-items: start">
+          
         </div>
       </div>
       <p style="margin: 0; padding: 16px 20px; background: #F3DADD; border-radius: 14px; font-size: 13px; line-height: 1.6; color: #2A1518" id="tarifNote"></p>
@@ -330,7 +336,7 @@ a{color:#6B1425}a:hover{color:#2A1518}
 
 <script>
 (function(){
-    const PAIRS = [
+const PAIRS = [
       { label: 'Cil à cil ou volume', title: 'Cil à cil ou volume russe', text: 'À gauche, un cil à cil léger qui ouvre le regard. À droite, un volume russe plus dense pour un effet intense.',
         left: 'assets/comparer-cilacil.jpg', leftAlt: 'Œil avec extensions cil à cil', leftLabel: 'Cil à cil',
         right: 'assets/comparer-volume.jpg', rightAlt: 'Œil avec extensions volume russe', rightLabel: 'Volume russe' },
@@ -411,7 +417,8 @@ a{color:#6B1425}a:hover{color:#2A1518}
     const base = 'min-height: 44px; padding: 0 22px; border-radius: 999px; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer; transition: all .2s; ';
     const on = 'background: #6B1425; color: #FBF6F3; border: 1px solid #6B1425;';
     const off = 'background: transparent; color: #6B1425; border: 1px solid #E2AEB6;';
-    const PHOTO = {
+    
+const PHOTO = {
       regard: ['assets/regard-cilacil.jpg', 'Extensions de cils cil à cil'],
       ongles: ['assets/ongles-etoiles.jpg', 'French corail sur ongles amande'],
       pieds: ['assets/pieds-french.jpg', 'Semi-permanent pieds en french'],
@@ -439,6 +446,7 @@ a{color:#6B1425}a:hover{color:#2A1518}
       cap: 'font-size: 12px; margin-top: auto; ' + (i % 3 === 2 ? 'color: #F3DADD;' : 'color: #6B1425;')
     });
     const loop = (list) => list.concat(list).map(card);
+    
 const G = [
           { photo: true, src: 'assets/ongles-etoiles.jpg', alt: 'French corail et étoiles de mer sur ongles amande', cap: 'French corail' },
           { photo: true, src: 'assets/regard-volume.jpg', alt: 'Extensions de cils volume', cap: 'Volume russe' },
