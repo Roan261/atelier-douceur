@@ -39,6 +39,16 @@ a{color:#6B1425}a:hover{color:#2A1518}
 .bande:hover .track{animation-play-state:paused}
 @media (prefers-reduced-motion: reduce){.track{animation:none}}
 @media (max-width: 760px){.hide-sm{display:none !important}}
+.nav-m{display:none}
+.nav-m::-webkit-scrollbar{display:none}
+@media (max-width: 760px){
+.nav-m{display:flex !important}
+.head-in{padding:10px 20px !important}
+.head-logo{width:92px !important}
+#haut{min-height:620px !important}
+#haut .hero-img{object-position:84% 50% !important}
+#haut .hero-veil{background:rgba(251,246,243,0.74) !important}
+}
 </style>
 
 <style>html{scroll-behavior:smooth}section[id]{scroll-margin-top:84px}</style>
@@ -49,9 +59,9 @@ a{color:#6B1425}a:hover{color:#2A1518}
 
   <!-- NAV -->
   <header style="position: sticky; top: 0; z-index: 50; border-bottom: 1px solid #EBDCD8; background: rgba(251,246,243,0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px)">
-    <div style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+    <div class="head-in" style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
       <a href="#haut" aria-label="Atelier Douceur — accueil" style="display: flex; flex-direction: column; align-items: center; text-decoration: none">
-        <img src="assets/logo.svg" alt="Atelier" style="width: 118px; height: auto; display: block">
+        <img class="head-logo" src="assets/logo.svg" alt="Atelier" style="width: 118px; height: auto; display: block">
         <span style="font-family: 'Ms Madi', cursive; font-size: 20px; line-height: 0.9; color: #6B1425; margin-left: 12px">douceur</span>
       </a>
       <nav class="hide-sm" aria-label="Navigation principale" style="display: flex; gap: 32px; font-size: 14px; font-weight: 500">
@@ -63,12 +73,19 @@ a{color:#6B1425}a:hover{color:#2A1518}
       </nav>
       <a class="btn-main" href="https://iarabeauty.com/fr/pro/atelierdouceur" style="display: inline-flex; align-items: center; height: 44px; padding: 0 22px; border-radius: 999px; background: #6B1425; color: #FBF6F3; text-decoration: none; font-size: 14px; font-weight: 500; transition: background .2s">Réserver</a>
     </div>
+    <nav class="nav-m" aria-label="Navigation" style="gap: 22px; overflow-x: auto; scrollbar-width: none; padding: 0 20px 12px; font-size: 14px; font-weight: 500; white-space: nowrap">
+      <a href="#soins" style="color: #6B1425; text-decoration: none; padding: 6px 0">Soins</a>
+      <a href="#comparer" style="color: #6B1425; text-decoration: none; padding: 6px 0">Résultats</a>
+      <a href="#tarifs" style="color: #6B1425; text-decoration: none; padding: 6px 0">Tarifs</a>
+      <a href="#avis" style="color: #6B1425; text-decoration: none; padding: 6px 0">Avis</a>
+      <a href="#infos" style="color: #6B1425; text-decoration: none; padding: 6px 0">Bon à savoir</a>
+    </nav>
   </header>
 
   <!-- HERO -->
   <section id="haut" style="position: relative; width: 100%; min-height: 820px; display: flex; align-items: center; overflow: hidden; background: #F1E4E6">
-    <img src="assets/hero.jpg" alt="Pinceaux, vernis rose et main aux ongles amande roses" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; display: block">
-    <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(251,246,243,0) 18%, rgba(251,246,243,0.62) 38%, rgba(251,246,243,0.62) 62%, rgba(251,246,243,0) 82%)"></div>
+    <img class="hero-img" src="assets/hero.jpg" alt="Pinceaux, vernis rose et main aux ongles amande roses" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; display: block">
+    <div class="hero-veil" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(251,246,243,0) 18%, rgba(251,246,243,0.62) 38%, rgba(251,246,243,0.62) 62%, rgba(251,246,243,0) 82%)"></div>
     <div style="position: relative; width: 100%; max-width: 1200px; margin: 0 auto; padding: 120px 24px; box-sizing: border-box; display: flex; justify-content: center">
       <div style="max-width: 620px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 26px; color: #2A1518">
         <h1 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(42px, 5vw, 70px); line-height: 1; letter-spacing: -0.02em; color: #2A1518">Le regard <span style="font-style: italic; color: #6B1425">sublimé</span>, les mains <span style="font-style: italic; color: #6B1425">soignées</span>.</h1>
